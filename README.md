@@ -1,3 +1,6 @@
+
+![Secure Shield Banner](./assets/secure-shield-banner.png)
+
 # Secure Shield — Security Mini-System
 
 **Building secure applications starts with understanding how attackers exploit insecure ones.**
