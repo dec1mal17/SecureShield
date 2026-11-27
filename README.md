@@ -1,5 +1,5 @@
 
-![Secure Shield Banner](./assets/secure-shield-banner.png)
+![Secure Shield Banner](./assets/secureshield.png)
 
 # Secure Shield — Security Mini-System
 
